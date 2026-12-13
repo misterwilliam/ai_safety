@@ -1,7 +1,11 @@
 # Self-knowledge of argument rating
 
-Do a model's reports about how it rates arguments come from knowing its own behavior? This
-folder holds the code to collect the reports, measure the behavior, and compare the two.
+Do a model's self-reports about how it rates arguments come from knowing its own
+behavior? This folder holds the code to collect the reports, measure the behavior, and
+compare the two.
+
+On this task, the self-reports looked like general knowledge about language models rather
+than self-knowledge. See [FINDINGS.md](FINDINGS.md).
 
 ## Setup
 
