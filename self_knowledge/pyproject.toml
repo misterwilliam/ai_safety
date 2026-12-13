@@ -1,0 +1,5 @@
+# Test settings only: the script is run directly, not installed as a package.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# The tests import the script as a module from this folder.
+pythonpath = ["."]
